@@ -1,0 +1,31 @@
+🔹 Page 1: World War I (1914-1918)
+Causes: Interactive Infographic (Gavrilo Princip, Alliances, Nationalism, etc.)
+Major Battles: A map with clickable hotspots for battle details.
+End of War: Treaty of Versailles summary with a timeline animation.
+Fun Fact Slider: Scrollable carousel with interesting facts.
+🔹 Page 2: World War II (1939-1945)
+Causes: Animated explainer on Hitler’s rise, Treaty of Versailles, etc.
+Major Events: Interactive timeline of key moments (Pearl Harbor, D-Day).
+Impact: Short video snippets on war consequences (Holocaust, UN Formation).
+Weapons & Technology: Slideshow with images and descriptions of weapons used.
+🔹 Page 3: Key Figures
+Allied Leaders: Churchill, Roosevelt, Stalin, De Gaulle
+Axis Leaders: Hitler, Mussolini, Hirohito
+Clickable Cards: Click on a leader to get details, quotes, and their role.
+🔹 Page 4: Interactive Section
+Map of World War Locations: Hover over a country to see its role.
+War Propaganda Posters: Click to enlarge and read about them.
+Letters from Soldiers: AI-generated letters based on real war stories.
+🔹 Page 5: Quiz & Games
+WW Fact Quiz: Multiple-choice questions with scores.
+Battle Strategy Game: Simple drag-and-drop game (e.g., match the battle to the year).
+🔹 Page 6: Gallery & Resources
+Rare Photos: Slideshow with captions.
+Documentary Links: YouTube embeds of important war documentaries.
+Downloadable PDFs: Study guides, treaties, and war summaries.
+🛠️ Tech Stack & Features
+🔹 HTML, CSS, JavaScript (for structure & styling)
+🔹 Bootstrap (for responsiveness)
+🔹 GSAP / AOS.js (for cool animations)
+🔹 Chart.js (for data visualizations)
+🔹 Quiz.js (for interactive quizzes)

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World War Facts</title>
+    <link rel="stylesheet" href="WWF.css">
+    <script defer src="WWF.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <h1>⚔️ World War Facts</h1>
+        <nav>
+            <ul>
+                <li><a href="#ww1">WWI</a></li>
+                <li><a href="#ww2">WWII</a></li>
+                <li><a href="#leaders">Key Figures</a></li>
+                <li><a href="#interactive">Interactive</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Explore the Wars That Shaped Our World</h2>
+        <p>Learn about the causes, battles, leaders, and impact of World War I & II.</p>
+    </section>
+
+    <!-- World War I Section -->
+    <section id="ww1" class="section">
+        <h2>🌍 World War I (1914-1918)</h2>
+        <p>Causes of the war:</p>
+        <canvas id="ww1Chart"></canvas> <!-- Interactive Infographic -->
+        
+        <h3>Major Battles:</h3>
+        <div class="map">
+            <img src="WWF_MAPjpg.jpg" alt="WWI Map">
+            <div class="hotspot" style="top:30%; left:50%;" data-info="Battle of Verdun (1916)"></div>
+            <div class="hotspot" style="top:50%; left:40%;" data-info="Battle of the Somme (1916)"></div>
+        </div>
+        
+        <h3>End of the War:</h3>
+        <div class="timeline">
+            <div class="event">1918 - Armistice Signed</div>
+            <div class="event">1919 - Treaty of Versailles</div>
+        </div>
+    </section>
+
+    <!-- World War II Section -->
+    <section id="ww2" class="section">
+        <h2>⚡ World War II (1939-1945)</h2>
+        <p>Major Events Timeline:</p>
+        <div class="timeline">
+            <div class="event">1939 - Germany Invades Poland</div>
+            <div class="event">1941 - Pearl Harbor Attack</div>
+            <div class="event">1945 - Atomic Bombs Dropped</div>
+        </div>
+    </section>
+
+    <!-- Key Figures Section -->
+    <section id="leaders" class="section">
+        <h2>🚀 Key Figures</h2>
+        <div class="leader-card" onclick="showLeaderInfo('churchill')">
+            <h3>Winston Churchill</h3>
+        </div>
+        <div class="leader-card" onclick="showLeaderInfo('hitler')">
+            <h3>Adolf Hitler</h3>
+        </div>
+        <div id="leader-info"></div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section">
+        <h2>🧠 Test Your Knowledge</h2>
+        <div class="quiz-container">
+            <p id="question">When did WWII start?</p>
+            <button class="quiz-btn" onclick="checkAnswer(1939)">1939</button>
+            <button class="quiz-btn" onclick="checkAnswer(1914)">1914</button>
+            <p id="result"></p>
+        </div>
+    </section>
+
+    <!-- Gallery & Resources -->
+    <section id="gallery" class="section">
+        <h2>📸 Historical Gallery</h2>
+        <div class="slideshow">
+            <img src="Soldiersjpg.jpg" alt="WWII Soldiers">
+            <img src="D-day.jpg" alt="D-Day Landing">
+        </div>
+        <h3>📂 Resources</h3>
+        <a href="treaty-of-versailles..pdf" download>Download Treaty of Versailles</a>
+    </section>
+
+    <!-- Footer -->+
+    <footer>
+        <p> World War Facts | Educational Project</p>
+    </footer>
+</body>
+</html>
